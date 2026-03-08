@@ -1,0 +1,4 @@
+tasks.txt
+__pycache__/
+*.__pyc
+data.txt

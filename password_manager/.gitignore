@@ -1,0 +1,15 @@
+# Секретные файлы
+*.key
+*.hash
+*.dat
+
+# Папки сборки
+build/
+dist/
+
+# python
+__pycache__/
+*.pyc
+
+# pyinstaller
+*.spec
