@@ -13,3 +13,8 @@ __pycache__/
 
 # pyinstaller
 *.spec
+
+# Окружение
+.venv/
+env/
+venv/
